@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.lsungminlee.hospitalguide",
+    "sha256_cert_fingerprints": ["EB:A1:A8:D9:28:48:58:2D:DE:EE:6E:C0:D6:D3:82:AF:55:91:0A:12:FF:A8:80:90:7F:FB:40:44:C9:71:F1:81"]
+  }
+}]
